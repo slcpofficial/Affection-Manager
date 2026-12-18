@@ -19,4 +19,4 @@ C:/
 <img src="images/rpygoeshere.jpg" alt="Rpy File 1" width="400">
 <img src="images/rpygoeshere2.jpg" alt="Rpy File 2" width="400">
 
-And you're done!
+And you're done, enjoy!
