@@ -20,7 +20,3 @@ C:/
 <img src="images/rpygoeshere2.jpg" alt="Rpy File 2" width="400">
 
 And you're done!
-
-Also join my Discord server!
-
-`discord.gg/didntmakeanactualserverfornow,waituntilthisisactuallydoneiloveu`
