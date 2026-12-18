@@ -1,2 +1,23 @@
-# Affection-Manager
-An MAS submod that allows you to change freely your Monika's affection without needing to dig into the game's code!
+![Affection Manager](MAS_Affection_Manager.png)
+
+Hey there! If you're here to install the Manage Affection submod, follow these steps!
+
+Put `affection_manager.rpy` inside `game/submods/Affection Manager`. If you don't know where that is:
+
+```text
+C:/
+└── Program Files (x86)/
+    └── Steam/
+        └── steamapps/
+            └── common/
+                └── Doki Doki Literature Club/
+                    └── game/
+                        └── submods/
+                            └── Affection Manager/
+```
+
+And you're done!
+
+Also join my Discord server!
+
+`discord.gg/didntmakeanactualserverfornow,waituntilthisisactuallydoneiloveu`
