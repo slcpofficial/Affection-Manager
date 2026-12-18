@@ -1,4 +1,5 @@
-![Affection Manager](MAS_Affection_Manager.png)
+<img src="MAS_Affection_Manager.jpg" alt="Affection Manager" width="400">
+
 
 Hey there! If you're here to install the Manage Affection submod, follow these steps!
 
