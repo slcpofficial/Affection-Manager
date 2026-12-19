@@ -21,6 +21,6 @@ C:/
 <img src="images/rpygoeshere2.jpg" alt="Rpy File 2" width="400">
 
 And you're done, enjoy!
-Feel free to DM me!
+Feel free to DM me on Discord!
 `lena_blox0_72824`
 [-WIP-]
