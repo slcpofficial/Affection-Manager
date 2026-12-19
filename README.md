@@ -2,7 +2,7 @@
 <img src="images/MAS_Affection_Manager.jpg" alt="Affection Manager" width="400">
 
 
-Hey there! This is an independent project made entirely by me, so if you'd like to share it, i'd really appreciate it `(^△^)´
+Hey there! This is an independent project made entirely by me, so if you could share it, i'd really appreciate it `(^△^)´
 
 <img src="images/MAS_HowToInstall.png" alt="Affection Manager" width="400">
 Put `affection_manager.rpy` inside `game/submods/Affection Manager`. If you don't know where that is:
