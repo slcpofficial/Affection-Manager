@@ -1,4 +1,4 @@
-<img src="images/MAS_WIP.png" alt="Changelog" width="400">
+<img src="images/MAS_WIP.png" alt="Changelog" width="800">
 <img src="images/MAS_Affection_Manager.jpg" alt="Affection Manager" width="400">
 
 
