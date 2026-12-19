@@ -24,6 +24,7 @@ C:/
 <img src="images/MAS_Header.png" alt="Header" width="400">
 <img src="images/MAS_Features.png" alt="Features" width="400">
 Current features: Add affection, Remove affection and Check affection.
+<img src="images/MAS_Header.png" alt="Header" width="400">
 <img src="images/MAS_Changelog.png" alt="Changelog" width="400">
 1.0- Submod was released. 
 <img src="images/MAS_Header.png" alt="Header" width="400">
