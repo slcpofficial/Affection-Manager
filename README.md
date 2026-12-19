@@ -35,7 +35,7 @@ Current features: Add affection, Remove affection and Check affection.
 <img src="images/MAS_Screenshot3.png" alt="Screenshot number 3" width="400">
 <img src="images/MAS_Removing.png" alt="Remove" width="400">
 
-To remove affection, you can do it in two ways: Typing an negative number on "Add Affection" or remove an amount **you already added**
+To remove affection, you can do it in two ways: Typing a negative number on "Add Affection" or remove an amount **you already added**
 
 <img src="images/MAS_Example.png" alt="`Example" width="200">
 
@@ -44,7 +44,7 @@ If you add 10 affection, then 5, two options will appear:
 
 <img src="images/MAS_Header.png" alt="Header" width="400">
 <img src="images/MAS_Warning.png" alt="Warning" width="400">
-Be carefull while using this mod, affection is something **really** dangerous to play with, so **always** back up before addind or removing affection.
+Be careful while using this mod, affection is something **really** dangerous to play with, so **always** back up before adding or removing affection.
 
 <img src="images/MAS_Backup.png" alt="HTBackup" width="400">
 
