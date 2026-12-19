@@ -1,8 +1,9 @@
 <img src="images/MAS_Affection_Manager.jpg" alt="Affection Manager" width="400">
 
 
-Hey there! If you're here to install the Manage Affection submod, follow these steps!
+Hey there! This is an independent project made by me, so if you'd like to share it, i'd really appreciate it ♡
 
+<img src="images/MAS_HowTo_Install.jpg" alt="Affection Manager" width="400">
 Put `affection_manager.rpy` inside `game/submods/Affection Manager`. If you don't know where that is:
 
 ```text
@@ -20,4 +21,4 @@ C:/
 <img src="images/rpygoeshere2.jpg" alt="Rpy File 2" width="400">
 
 And you're done, enjoy!
-[WIP]
+-WIP-
