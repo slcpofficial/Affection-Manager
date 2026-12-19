@@ -35,9 +35,7 @@ Current features: Add affection, Remove affection and Check affection.
 <img src="images/MAS_Screenshot3.png" alt="Screenshot number 3" width="400">
 <img src="images/MAS_Removing.png" alt="Remove" width="400">
 
-To remove affection, you can do it in two ways:
-1- Typing an negative number on "Add Affection"
-2- Remove an ammout **you already added**
+To remove affection, you can do it in two ways: Typing an negative number on "Add Affection" or remove an ammout **you already added**
 
 <img src="images/MAS_Example.png" alt="`Example" width="200">
 
