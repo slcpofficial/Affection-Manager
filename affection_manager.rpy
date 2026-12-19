@@ -68,7 +68,7 @@ init -1 python in mas_affpopup:
         return int(match.group(1)), match.group(2), int(match.group(3))
 
     def remove_amount(amount):
-        left = min(float(amount), total())
+        left = float(amount)
         removed = _remove(left)
 
         if removed > 0.0:
@@ -246,7 +246,7 @@ label mas_affpopup_add:
         m 1eua "Okay, no changes then~"
 
     elif affpopup_amount < 0:
-        if mas_affpopup.total() > 0:
+        if _mas_getAffection() > mas_affpopup.MIN_AFF:
             m 2eksdlc "Removing!?{w=1}{nw}"
             m 4ekd "Are you sure...{w=0.5}?{nw}"
             $ _history_list.pop()
@@ -263,10 +263,14 @@ label mas_affpopup_add:
                 "No, keep it":
                     m 1hua "Phew...{w=0.5} I'm glad you changed your mind, [player]!"
         else:
-            m 1ekc "There's nothing from this session to remove, [player]..."
+            m 1ekc "It can't go any lower than 0, [player]..."
             m 2ektuc "You weren't going to remove something you didn't add, right?!"
             m 2dkc "..."
-            m 2efc "I'm not doing this."
+            m 2ekc "Just add more again, okay...?"
+            $ affpopup_now = int(_mas_getAffection())
+            show monika 2dkc
+            "{i}({b}You{/b} removed [affpopup_taken_txt] affection. Your affection with [m_name] is [affpopup_now]!){/i}"
+            $ del affpopup_now
 
     else:
         $ affpopup_given = mas_affpopup.give(affpopup_amount)
@@ -413,7 +417,8 @@ label mas_affpopup_extras_checkaff:
 label mas_affpopup_checkaff_flow:
     $ affpopup_now = int(_mas_getAffection())
     m 5tsu "Feeling like checking affection hmm~?"
-    m 2hua "You currently have [affpopup_now] afection!"
+    show monika 2hua at t11 with dissolve_monika
+    m 2hua "You currently have [affpopup_now] affection!"
     $ del affpopup_now
     return
 
@@ -452,3 +457,5 @@ label mas_affpopup_button:
         except Exception:
             pass
     return
+
+# End of THE WORLD
