@@ -3,7 +3,7 @@
 
 Hey there! This is an independent project made by me, so if you'd like to share it, i'd really appreciate it ♡
 
-<img src="images/MAS_HowTo_Install.jpg" alt="Affection Manager" width="400">
+<img src="MAS_HowToInstall.jpg" alt="Affection Manager" width="400">
 Put `affection_manager.rpy` inside `game/submods/Affection Manager`. If you don't know where that is:
 
 ```text
