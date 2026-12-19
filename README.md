@@ -18,6 +18,7 @@ C:/
                         └── submods/
                             └── Affection Manager/
 ```
+<img src="images/MAS_Header.png" alt="Header" width="400">
 <img src="images/rpygoeshere.jpg" alt="Rpy File 1" width="400">
 <img src="images/rpygoeshere2.jpg" alt="Rpy File 2" width="400">
 <img src="images/MAS_Header.png" alt="Header" width="400">
