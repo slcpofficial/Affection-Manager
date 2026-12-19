@@ -1,3 +1,4 @@
+<img src="images/MAS_WIP.png" alt="Changelog" width="400">
 <img src="images/MAS_Affection_Manager.jpg" alt="Affection Manager" width="400">
 
 
@@ -25,6 +26,4 @@ C:/
 1.0- Submod was released. 
 <img src="images/MAS_YoureHere.png" alt="You're here!" width="200">
 And you're done, enjoy!
-Feel free to DM me on Discord!
-`lena_blox0_72824`
-[-WIP-]
+Feel free to DM me on Discord! "lena_blox0_72824", please be nice ♡
