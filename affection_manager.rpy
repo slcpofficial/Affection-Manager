@@ -19,9 +19,6 @@ init -1 python in mas_affpopup:
 
     session_adds = []
 
-    # True after Monika gave the long "power of" speech, does not save between session
-    seen_power_speech = False
-
     def total():
         """
         Everything added through this popup in the current session.
@@ -59,12 +56,6 @@ init -1 python in mas_affpopup:
 
 
     def parse_operation(text):
-        """
-        Detects "number * number" or "number ^ number".
-
-        OUT:
-            tuple - (a, symbol, b) with a and b as ints, or None
-        """
         if not text:
             return None
 
@@ -75,13 +66,6 @@ init -1 python in mas_affpopup:
         return int(match.group(1)), match.group(2), int(match.group(3))
 
     def remove_amount(amount):
-        """
-        Removes up to `amount` of what was added this session,
-        newest additions first. Never removes more than was added.
-
-        OUT:
-            float - affection really removed
-        """
         left = min(float(amount), total())
         removed = _remove(left)
 
@@ -96,10 +80,6 @@ init -1 python in mas_affpopup:
         return removed
 
     def _find_setter():
-        """
-        Finds MAS's private __set_aff. Ren'Py renames names that start with
-        two underscores, so it also looks for the renamed version.
-        """
         ns = store.mas_affection
 
         setter = getattr(ns, "__set_aff", None)
@@ -124,15 +104,7 @@ init -1 python in mas_affpopup:
         return True
 
     def _shift(delta, reason):
-        """
-        Moves affection by delta (positive or negative), clamped to the MAS
-        limits, and refreshes the affection level.
-
-        OUT:
-            float - change that REALLY happened (signed, measured from the
-                actual affection value; 0.0 if nothing changed)
-        """
-        before = store._mas_getAffection()
+       before = store._mas_getAffection()
         target = max(min(before + delta, MAX_AFF), MIN_AFF)
 
         if target == before:
@@ -146,8 +118,7 @@ init -1 python in mas_affpopup:
 
     def give(amount):
         """
-        Adds affection with no daily/bypass limit and remembers how much was
-        really added.
+        Adds affection with no daily/bypass limit and remembers how much was added
 
         OUT:
             float - affection really added
@@ -159,12 +130,6 @@ init -1 python in mas_affpopup:
         return added
 
     def _remove(amount):
-        """
-        Removes exactly this much affection (no 40% split, bank untouched).
-
-        OUT:
-            float - affection really removed
-        """
         if amount <= 0.0:
             return 0.0
 
@@ -209,6 +174,7 @@ init -1 python in mas_affpopup:
         text = "{0:.2f}".format(value).rstrip("0").rstrip(".")
         return text or "0"
 
+# All dialogue starts here, so if you're reading this to change something, line 179!
 
 label mas_affpopup_add:
     $ affpopup_text = mas_input(
@@ -359,7 +325,6 @@ label mas_affpopup_remove_menu:
     $ del affpopup_has_many, affpopup_added_txt, affpopup_last_txt
     return
 
-
 label mas_affpopup_ask:
     $ affpopup_has_added = mas_affpopup.total() > 0.0
 
@@ -380,6 +345,8 @@ label mas_affpopup_ask:
     $ del affpopup_has_added
     return
 
+# All dialogue ends here!
+
 init 10 python:
     if "mas_affpopup_extras" not in config.overlay_screens:
         config.overlay_screens.append("mas_affpopup_extras")
@@ -389,7 +356,7 @@ screen mas_affpopup_extras():
 
     if store.mas_extramenu.menu_visible:
         frame:
-            area (285, 450, 214, 140)
+            area (285, 450, 214, 177)
             style "mas_extra_menu_frame"
             has vbox
             spacing 2
@@ -398,7 +365,7 @@ screen mas_affpopup_extras():
                 text_style "mas_extra_menu_label_text"
                 xalign 0.5
 
-            textbutton _("Add Affection"):
+            textbutton _("Add affection"):
                 style "mas_adjustable_button"
                 selected False
                 xsize 196
@@ -415,6 +382,18 @@ screen mas_affpopup_extras():
                 sensitive store.mas_affpopup.total() > 0.0
                 action Jump("mas_affpopup_extras_remove")
 
+            textbutton _("Remove..."):
+                ...
+                action Jump("mas_affpopup_extras_remove")
+
+            textbutton _("Check effection"):
+                style "mas_adjustable_button"
+                selected False
+                xsize 196
+                ysize 35
+                xalign 0.5
+                action Jump("mas_affpopup_extras_checkaff")
+
 label mas_affpopup_extras_add:
     $ store.mas_extramenu.menu_visible = False
     hide screen mas_extramenu_area
@@ -426,6 +405,27 @@ label mas_affpopup_extras_remove:
     hide screen mas_extramenu_area
     call mas_affpopup_remove_menu
     jump mas_affpopup_extras_back
+
+label mas_affpopup_extras_remove:
+    $ store.mas_extramenu.menu_visible = False
+    hide screen mas_extramenu_area
+    call mas_affpopup_remove_menu
+    jump mas_affpopup_extras_back
+
+label mas_affpopup_extras_checkaff:
+    $ store.mas_extramenu.menu_visible = False
+    hide screen mas_extramenu_area
+    call mas_affpopup_checkaff_flow
+    jump mas_affpopup_extras_back
+
+label mas_affpopup_checkaff_flow:
+    $ affpopup_now = int(_mas_getAffection())
+    m 5tsu "Feeling like checking affection hmm~?"
+    m 2hua "You currently have [affpopup_now] afection!"
+    $ del affpopup_now
+    return
+
+label mas_affpopup_extras_back:
 
 label mas_affpopup_extras_back:
     show monika 1eua at t11 with dissolve_monika
