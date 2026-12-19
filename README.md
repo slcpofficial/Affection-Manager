@@ -27,7 +27,8 @@ Current features: Add affection, Remove affection and Check affection.
 <img src="images/MAS_Header.png" alt="Header" width="400">
 <img src="images/MAS_Changelog.png" alt="Changelog" width="400">
 1.0- Submod was released. 
-<img src="images/MAS_Header.png" alt="Header" width="400">
 <img src="images/MAS_YoureHere.png" alt="You're here!" width="200">
+<img src="images/MAS_Header.png" alt="Header" width="400">
+
 And you're done, enjoy!
 Feel free to DM me on Discord! "lena_blox0_72824", please be nice ♡
