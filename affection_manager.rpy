@@ -17,6 +17,8 @@ init -1 python in mas_affpopup:
     # If True: shows "Manage affection" in Talk > "Hey Monika...". If "False" then it won't. Requires restart.
     SHOW_IN_TALK_MENU = True
 
+    seen_power_speech = False
+
     session_adds = []
 
     def total():
@@ -104,7 +106,7 @@ init -1 python in mas_affpopup:
         return True
 
     def _shift(delta, reason):
-       before = store._mas_getAffection()
+        before = store._mas_getAffection()
         target = max(min(before + delta, MAX_AFF), MIN_AFF)
 
         if target == before:
@@ -382,11 +384,7 @@ screen mas_affpopup_extras():
                 sensitive store.mas_affpopup.total() > 0.0
                 action Jump("mas_affpopup_extras_remove")
 
-            textbutton _("Remove..."):
-                ...
-                action Jump("mas_affpopup_extras_remove")
-
-            textbutton _("Check effection"):
+            textbutton _("Check affection"):
                 style "mas_adjustable_button"
                 selected False
                 xsize 196
@@ -398,12 +396,6 @@ label mas_affpopup_extras_add:
     $ store.mas_extramenu.menu_visible = False
     hide screen mas_extramenu_area
     call mas_affpopup_add
-    jump mas_affpopup_extras_back
-
-label mas_affpopup_extras_remove:
-    $ store.mas_extramenu.menu_visible = False
-    hide screen mas_extramenu_area
-    call mas_affpopup_remove_menu
     jump mas_affpopup_extras_back
 
 label mas_affpopup_extras_remove:
@@ -424,8 +416,6 @@ label mas_affpopup_checkaff_flow:
     m 2hua "You currently have [affpopup_now] afection!"
     $ del affpopup_now
     return
-
-label mas_affpopup_extras_back:
 
 label mas_affpopup_extras_back:
     show monika 1eua at t11 with dissolve_monika
