@@ -42,8 +42,7 @@ To remove affection, you can do it in two ways:
 <img src="images/MAS_Example.png" alt="`Example" width="200">
 
 If you add 10 affection, then 5, two options will appear:
-1- "Remove the 15 affection i added this session." — Removes ALL affection added through this submod
-2- Remove the 5 affection I added most recently" - Removes the most recently added amount through this submod
+"Remove the 15 affection i added this session." — Removes ALL affection added through this submod and "Remove the 5 affection I added most recently" - Removes the most recently added amount through this submod
 
 <img src="images/MAS_Header.png" alt="Header" width="400">
 
